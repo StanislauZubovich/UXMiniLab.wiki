@@ -3,7 +3,7 @@
 * [RS School 2016Q3 Playlist](https://www.youtube.com/watch?list=PLe--kalBDwjiXq7_8kUgcMmZJpix9ITkK&v=axJfr0sI88w)
 
 ### Lectures:
-1. [HTML & CSS Basics](https://github.com/StanislauZubovich/UXMiniLab/blob/master/Lecture-HTML-%26-CSS-Basics.)
+1. [HTML & CSS Basics](https://github.com/StanislauZubovich/UXMiniLab/wiki/Lecture-HTML-&-CSS-Basics)
 2. [Position. Floats. Semantics. CSS3](https://github.com/StanislauZubovich/UXMiniLab/wiki/Position.-Floats.-Semantics.-CSS3)
 3. [CSS Recipes & Design Patterns](https://github.com/StanislauZubovich/UXMiniLab/wiki/CSS-Recipes-&-Design-Patterns)
 4. [Responsive Web Design. Flexbox](https://github.com/StanislauZubovich/UXMiniLab/wiki/Responsive-Web-Design.-Flexbox)

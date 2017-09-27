@@ -2,7 +2,7 @@
 
 ***
 
-![HTML](https://github.com/rolling-scopes/course-curriculum/blob/master/img/slides.png)  **Slides:**
+!**Slides:**
 
 [Slides 1](http://anastasia-tayanovskaya.github.io/css-recipes/)
 
@@ -13,13 +13,13 @@
 ***
 
 
-![HTML](https://github.com/rolling-scopes/course-curriculum/blob/master/img/video.png)   **Video**
+!**Video**
 
 [Video 1](https://www.youtube.com/watch?v=DbutriT37aI)  [Video 2](https://youtu.be/8IdwZzGeErQ?t=3)
 
 ***
 
-![HTML](https://github.com/rolling-scopes/course-curriculum/blob/master/img/book.png)   **Content**
+!**Content**
 * Horizontal centering of the block element
 * Horizontal centering of texts
 * Vertical align of inline-block elements (2 techniques)
@@ -32,10 +32,3 @@
 * Sliding door technique
 * How to use CSS3 for buttons
 * How to create different page layouts
-
-
-***
-![Feedback](https://github.com/rolling-scopes/course-curriculum/blob/master/img/feedback.png)
-**Feedback**
-
-[Click here to leave feedback](https://docs.google.com/forms/d/1F4NeS0oBq-CY805aqiPVp6CIrl4_nIYJ7Z_vUcMOFrQ/viewform)
