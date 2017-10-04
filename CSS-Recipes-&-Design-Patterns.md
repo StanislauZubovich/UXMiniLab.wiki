@@ -8,6 +8,8 @@
 
 [Slides 2](https://github.com/Anastasia-Tayanovskaya/css-recipes)
 
+[Slides 3](https://github.com/StanislauZubovich/UXMiniLab/blob/2017-Q3/slides/CSS-recipies.pptx)
+
 [Design Patterns](https://www.dropbox.com/sh/ybtr35o251t0e8h/AABmmAHd7AU-ivLzUzka04fZa?dl=0)
 
 ***
