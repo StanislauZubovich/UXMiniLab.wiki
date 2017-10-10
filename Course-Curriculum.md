@@ -7,12 +7,10 @@
 2. [Position. Floats. Semantics. CSS3](https://github.com/StanislauZubovich/UXMiniLab/wiki/Position.-Floats.-Semantics.-CSS3)
 3. [CSS Recipes & Design Patterns](https://github.com/StanislauZubovich/UXMiniLab/wiki/CSS-Recipes-&-Design-Patterns)
 4. [Responsive Web Design. Flexbox](https://github.com/StanislauZubovich/UXMiniLab/wiki/Responsive-Web-Design.-Flexbox)
-5. [CSS frameworks](https://github.com/StanislauZubovich/UXMiniLab/wiki/Preprocessors.-SASS)
-6. [Maintainable CSS]()
-7. [Workshop: HTML Forms. Images](https://github.com/StanislauZubovich/UXMiniLab/wiki/Workshop-HTML-Forms.-Images)
-8. [Web Accessibility](https://github.com/StanislauZubovich/UXMiniLab/wiki/Web-Accessibility)
-9. [Preprocessors. SASS](https://github.com/StanislauZubovich/UXMiniLab/wiki/Preprocessors.-SASS)
-10. [CSS Workshop: Layout](https://github.com/StanislauZubovich/UXMiniLab/wiki/Workshop-Layout)
+5. [CSS frameworks & preprocessors](https://github.com/StanislauZubovich/UXMiniLab/wiki/Preprocessors.-SASS)
+6. [Workshop: HTML Forms. Images](https://github.com/StanislauZubovich/UXMiniLab/wiki/Workshop-HTML-Forms.-Images)
+7. [Web Accessibility](https://github.com/StanislauZubovich/UXMiniLab/wiki/Web-Accessibility)
+8. [CSS Workshop: Layout](https://github.com/StanislauZubovich/UXMiniLab/wiki/Workshop-Layout)
 
 ### Html coding styleguide
 http://html-academy.ru/codeguide/
